@@ -1,3 +1,5 @@
+> **Archived:** This repository is no longer maintained and has been archived. It is kept read-only for reference.
+
 # metalsmith-bookify-html
 
 Combine several HTML files into one. Updates links to images and changes links to pages to use anchors.
